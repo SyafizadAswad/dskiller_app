@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LockIn App</string>
+    <string name="accessibility_service_description">LockIn App monitors which apps you open and helps you avoid doomscrolling by closing distracting apps after a time limit.</string>
+</resources>
